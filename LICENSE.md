@@ -1,4 +1,4 @@
-# 
+# Enhance your Polymarket trading with updated Polymarket Automation Script | multi-exchange-support + slippage-control, the #1 automation-script. Includes multi-exchange-support
 
 
 
